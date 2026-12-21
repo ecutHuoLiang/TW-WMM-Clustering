@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2020a%2B-orange.svg)](https://www.mathworks.com/)
 <!-- Uncomment and replace with your actual Zenodo DOI badge after creating Release v1.0.0 -->
-<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX) -->
+<!-- [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25483253.svg)](https://doi.org/10.5281/zenodo.25483253) -->
 
 **TW-WMM-Clustering (v1.0.0)** is an open-source MATLAB software package (interactive GUI + headless CLI) for **Terzaghi bias-corrected orientation clustering** of rock mass discontinuities from both **outcrops** and **boreholes** using a **weighted bipolar Watson mixture framework** on the $\mathrm{Gr}(1,3)$ Riemannian manifold.
 
@@ -102,7 +102,7 @@ If you use **TW-WMM-Clustering** in your research, please cite it via `CITATION.
   version      = {1.0.0},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.XXXXXXX},
+  doi          = {10.5281/zenodo.25483253},
   url          = {https://github.com/ecutHuoLiang/TW-WMM-Clustering}
 }
 ```
