@@ -11,7 +11,7 @@ authors:
     affiliation: "East China University of Technology"
     # orcid: "https://orcid.org/0000-0000-0000-0000"
 repository-code: "https://github.com/ecutHuoLiang/TW-WMM-Clustering"
-# doi: "10.5281/zenodo.XXXXXXX"
+doi: "10.5281/zenodo.25483253"
 keywords:
   - rock mass discontinuity
   - orientation clustering
