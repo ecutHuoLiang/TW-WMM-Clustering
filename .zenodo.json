@@ -1,0 +1,24 @@
+{
+  "title": "TW-WMM-Clustering: Terzaghi-Weighted Watson Mixture Model Software for Rock Mass Discontinuity Orientation Clustering (MATLAB)",
+  "description": "An open-source MATLAB platform (interactive GUI + headless CLI) for Terzaghi bias-corrected orientation clustering of rock mass discontinuities from both outcrops and boreholes on the Gr(1,3) Riemannian manifold. Integrates 3D Terzaghi sampling-bias weighting (outcrop plane dip direction/dip and borehole trend/plunge), Watson-K-means++ initialization, weighted structure-tensor centroid updates, geodesic silhouette K-optimization, Watson/Fisher concentration estimation, symmetric strike/dip-direction rose diagrams, 2D Gaussian KDE pole density contours, and publication-grade English SCI export (600 DPI PNG + vector SVG). Financial support was provided by the National Natural Science Foundation of China (Grant No. 42272321).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Huo, Liang",
+      "affiliation": "East China University of Technology"
+    }
+  ],
+  "keywords": [
+    "Rock Mass Discontinuity",
+    "Orientation Clustering",
+    "Terzaghi Bias Correction",
+    "Watson Distribution",
+    "Riemannian Manifold",
+    "Schmidt Stereonet",
+    "Rose Diagram",
+    "Pole Density Contour",
+    "MATLAB"
+  ],
+  "notes": "Financial support provided by the National Natural Science Foundation of China (NSFC), Grant No. 42272321."
+}

@@ -1,0 +1,29 @@
+# MATLAB temporary & autosave files
+*.asv
+*.m~
+*.autosave
+*.mex*
+*.p
+*.slxc
+slprj/
+
+# Generated outputs & local results
+results/
+examples/output/
+*.mat
+*.fig
+*.png
+*.svg
+*.tif
+*.tiff
+*.pdf
+*.eps
+
+# Keep bundled synthetic benchmark datasets tracked
+!data/demo_borehole_synthetic.xlsx
+!data/demo_outcrop_synthetic.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
