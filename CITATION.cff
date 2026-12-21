@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use TW-WMM-Clustering in your research, please cite it using the metadata below."
+title: "TW-WMM-Clustering: Terzaghi-Weighted Watson Mixture Model Software for Rock Mass Discontinuity Orientation Clustering (MATLAB)"
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+type: software
+authors:
+  - family-names: "Huo"
+    given-names: "Liang"
+    affiliation: "East China University of Technology"
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+repository-code: "https://github.com/ecutHuoLiang/TW-WMM-Clustering"
+# doi: "10.5281/zenodo.XXXXXXX"
+keywords:
+  - rock mass discontinuity
+  - orientation clustering
+  - Terzaghi correction
+  - Watson distribution
+  - Riemannian manifold
+  - Schmidt stereonet
+  - rose diagram
+  - pole density contour
+  - MATLAB
+abstract: >-
+  TW-WMM-Clustering is an open-source MATLAB software package (GUI + CLI) for
+  Terzaghi bias-corrected rock mass discontinuity orientation clustering on the
+  Gr(1,3) Riemannian manifold. It supports both outcrop-plane and borehole
+  sampling bias correction, weighted bipolar Watson clustering with geodesic
+  silhouette optimization, Watson/Fisher concentration statistics, and
+  dual-page 1x2 publication-grade SCI visualization (clustering curves,
+  clustered Schmidt stereonets, symmetric rose diagrams, and pole density
+  contours) exported at 600 DPI PNG and vector SVG. Financial support was
+  provided by the National Natural Science Foundation of China (Grant No.
+  42272321).
